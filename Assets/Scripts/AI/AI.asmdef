@@ -1,0 +1,19 @@
+{
+    "name": "AI",
+    "rootNamespace": "AI",
+    "references": [
+        "GUID:111b5154e8422e343b302ccd72326f95",
+        "GUID:9108c1a20dda21840845c6f578017c44",
+        "GUID:61fc38c66bdb1674d9be780fb1aee94a",
+        "GUID:0f8282db85063b3488ac0ef465bb590c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

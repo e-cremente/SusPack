@@ -1,0 +1,19 @@
+{
+    "name": "HUDSystem",
+    "rootNamespace": "HUDSystem",
+    "references": [
+        "GUID:f72aaddbb01b62f4a8278d3ebc78e365",
+        "GUID:b7e51c210496254408d0dbb9b8eba6c1",
+        "GUID:e45bce9aba1050149870908a516edb0b",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

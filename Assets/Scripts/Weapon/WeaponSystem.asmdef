@@ -1,0 +1,16 @@
+{
+    "name": "WeaponSystem",
+    "rootNamespace": "WeaponSystem",
+    "references": [
+        "GUID:0f8282db85063b3488ac0ef465bb590c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+    "name": "SharedInLevels",
+    "rootNamespace": "SharedInLevels",
+    "references": [
+        "GUID:9108c1a20dda21840845c6f578017c44",
+        "GUID:33402bf216f7993429ef43006074bdb6",
+        "GUID:4307f53044263cf4b835bd812fc161a4",
+        "GUID:111b5154e8422e343b302ccd72326f95",
+        "GUID:f72aaddbb01b62f4a8278d3ebc78e365",
+        "GUID:b7e51c210496254408d0dbb9b8eba6c1",
+        "GUID:5511c6197166b2541a33e5d57dba13b9",
+        "GUID:e45bce9aba1050149870908a516edb0b",
+        "GUID:0f8282db85063b3488ac0ef465bb590c",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

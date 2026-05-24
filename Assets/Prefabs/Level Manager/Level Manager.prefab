@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7471450787063106022
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8773275610594265202}
+  - component: {fileID: 5098602007654077444}
+  - component: {fileID: 3793698673102496871}
+  m_Layer: 0
+  m_Name: Level Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8773275610594265202
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7471450787063106022}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5098602007654077444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7471450787063106022}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33cbb7800119d3e4eb8a83828d3518ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerPrefab: {fileID: 2966515833959819685, guid: 0a48b1e45ce392a47b7c98cbcc4b35ee, type: 3}
+  playerController: {fileID: 88719514860251943, guid: 0e6fc5ff6176444438ede70ab3e3cbe3, type: 3}
+  inputManagerPrefab: {fileID: 4078311953630011873, guid: 78c34c07558fecd4fb816585533e7be1, type: 3}
+  firstPersonCameraPrefab: {fileID: 6872061801230751417, guid: 820b17c4a6c47a942b272e56fce041d3, type: 3}
+  uiControllerPrefab: {fileID: 3599048546997647267, guid: 42cc1a1ba5469b740a37da9c46745a98, type: 3}
+  pauseMenuPrefab: {fileID: -1507415450807617515, guid: 7f63dd9b3e6795b49b35fdd6ff1ec0b2, type: 3}
+  hudPrefab: {fileID: 1583030988090146842, guid: 738658b6477b24f45b038be32f3371eb, type: 3}
+  hudInstance: {fileID: 0}
+  hudManagerPrefab: {fileID: 656884197664791810, guid: dac4ccc35ea40c24194842bcd495b941, type: 3}
+  winningScreenManagerPrefab: {fileID: 8440367131366492025, guid: 9c5f87ef5f5d408428a43677dc8dd0a9, type: 3}
+  losingScreenManagerPrefab: {fileID: 5997220384342452109, guid: fe1074022d1edd140b28aa6144c7a15b, type: 3}
+  packagePrefab: {fileID: 2038599012422941743, guid: f13e9e977926d964d8f7ae891967223f, type: 3}
+  ammoPrefab: {fileID: 6679324997090889617, guid: 0c68031dc1e58cb4f8ae69445f56ed04, type: 3}
+--- !u!114 &3793698673102496871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7471450787063106022}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d9570ddca703b24b84c2406c10b8ce2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mixerGroupforVoice: {fileID: -5329064162926613775, guid: 357356582d1857d47b943c786723bcdd, type: 2}
+  packageVoice:
+  - {fileID: 8300000, guid: 60e052187e4bd0b488ee59f4769424a3, type: 3}
+  - {fileID: 8300000, guid: a5c1f2f79051bc9479ecc7bd111ae1ce, type: 3}
+  - {fileID: 8300000, guid: c93c2a30908a7054d882a98167bf72b2, type: 3}
+  - {fileID: 8300000, guid: 911534300be9ac24e9a082c92a4cdcb9, type: 3}
+  - {fileID: 8300000, guid: d6b1060f73d7ba84fbc9cf8248b2fad1, type: 3}
+  volumeVoice: 1
+  VoiceOver:
+  - {fileID: 8300000, guid: eedd9be7fce7a654db37b4bab6cc2e84, type: 3}
+  - {fileID: 8300000, guid: a15b86d2b7fad274ca5206270cdcb0fb, type: 3}
+  volumeVoiceOver: 1
+  ambient: {fileID: 8300000, guid: 17b97615a20a2204689ee36bfed4021c, type: 3}
+  volumeAmbient: 1

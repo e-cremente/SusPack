@@ -1,0 +1,20 @@
+{
+    "name": "Objects",
+    "rootNamespace": "Objects",
+    "references": [
+        "GUID:e45bce9aba1050149870908a516edb0b",
+        "GUID:9108c1a20dda21840845c6f578017c44",
+        "GUID:b7e51c210496254408d0dbb9b8eba6c1",
+        "GUID:0f8282db85063b3488ac0ef465bb590c",
+        "GUID:111b5154e8422e343b302ccd72326f95"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
